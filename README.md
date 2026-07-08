@@ -16,7 +16,8 @@
 | 产品名称 | 下拉框 | 选择特定产品或查看全部产品 |
 | 城市 | 下拉框 | 选择特定城市或查看全部城市 |
 | 销售渠道 | 下拉框 | 选择特定渠道或查看全部渠道 |
-![alt text](image.png)
+<img width="1796" height="1005" alt="image" src="https://github.com/user-attachments/assets/9440fa5d-c58f-4022-a5c9-e8c3b1a3faa1" />
+
 
 ### 2. 关键指标卡片
 
@@ -37,21 +38,24 @@
 - Export（出口）
 
 **操作**：点击饼图扇区可进行交叉筛选，其他图表将联动显示该渠道的数据。
-![alt text](image-1.png)![alt text](image-2.png)
+<img width="1796" height="1010" alt="image" src="https://github.com/user-attachments/assets/e977c39c-85a7-40d9-a1e6-1e2e6c719f6c" />
+
 
 #### 3.2 销售地区收入分布（饼图）
 
 展示不同地区的收入占比，图例显示主要地区名称及占比数据。
 
 **操作**：点击饼图扇区可进行交叉筛选，其他图表将联动显示该地区的数据。
-![alt text](image-3.png)
+<img width="1796" height="1009" alt="image" src="https://github.com/user-attachments/assets/1c631077-c8df-44d4-8518-b9c56723da2b" />
+
 
 #### 3.3 销售产品收入分布（饼图）
 
 展示不同产品的收入占比，图例显示主要产品名称及占比数据。
 
 **操作**：点击饼图扇区可进行交叉筛选，其他图表将联动显示该产品的数据。
-![alt text](image-4.png)
+<img width="1796" height="1008" alt="image" src="https://github.com/user-attachments/assets/ca884b92-7ec5-41d1-979d-5cf437c9abcd" />
+
 
 #### 3.4 销售收入对比图表（柱状图 + 折线图）
 
@@ -66,14 +70,16 @@
 - **颜色规则**：当今年销售收入 ≥ 去年时，柱体为绿色；当今年销售收入 < 去年时，柱体为黄色
 
 **操作**：悬停查看具体数值，点击图表元素进行交叉筛选。
-![alt text](image-7.png)
+<img width="1796" height="1005" alt="QQ图片20260708144413" src="https://github.com/user-attachments/assets/1fd814b3-18d8-4f17-b500-3dc483b41ee8" />
+
 
 #### 3.5 销售收入趋势（折线图）
 
 展示按季度划分的销售收入变化趋势，时间跨度从 2017-Q1 至 2019-Q4。
 
 **操作**：悬停查看每个季度的具体收入数值。
-![alt text](image-6.png)
+<img width="1788" height="1006" alt="image" src="https://github.com/user-attachments/assets/96e3b47b-4b31-4602-a89d-23aab29091f4" />
+
 
 ## 交互操作指南
 
@@ -81,7 +87,8 @@
 
 1. **年份筛选**：点击下拉箭头，勾选或取消勾选年份选项，支持多选
 2. **产品/城市/渠道筛选**：点击下拉箭头，选择具体选项或"所有"
-3. **清除所有筛选**：点击![alt text](image-8.png)清除所有筛选。
+3. **清除所有筛选**：点击<img width="45" height="32" alt="image" src="https://github.com/user-attachments/assets/8c8e55c0-218c-42dd-818a-5907543fbc35" />
+清除所有筛选。
 
 ### 图表交互
 
